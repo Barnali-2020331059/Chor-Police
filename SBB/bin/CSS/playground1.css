@@ -1,0 +1,143 @@
+.root{
+	-fx-background-image:url('../Images/play1back2.jpg');
+	-fx-background-size:cover;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to bottom,#D8BFD8,#483D8B);
+    -fx-background-radius: 15px;
+    -fx-text-fill: black;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-font-family:"Ebrima";
+    -fx-cursor:hand;
+}
+
+#myButton1:hover {
+    -fx-background-color: linear-gradient(to bottom,white,#808080);
+    -fx-text-fill: #191970;
+}
+#myButton2:hover {
+    -fx-background-color: linear-gradient(to bottom,white,#808080);
+    -fx-text-fill: #191970;
+}
+#myButton3:hover {
+    -fx-background-color: linear-gradient(to bottom,white,#808080);
+    -fx-text-fill: #191970;
+}
+#myButton4:hover {
+    -fx-background-color: linear-gradient(to bottom,white,#808080);
+    -fx-text-fill: #191970;
+}
+
+
+#startButton
+{
+	-fx-background-color: transparent;
+	-fx-text-fill: #84BDE0;
+	-fx-font-family:"Kristen ITC";
+	-fx-font-size: 23px;
+}
+
+#nextButton
+{
+	-fx-background-color: linear-gradient(to bottom,#DA70D6,#7B68EE);
+	-fx-text-fill: black;
+	-fx-font-family:"Kristen ITC";
+	-fx-font-size: 21px;
+	 -fx-background-radius: 30px;
+}
+#nextButton:hover {
+    -fx-background-color: linear-gradient(to bottom,white,#666633);
+    -fx-text-fill: #003333;
+    -fx-rotate:15deg;
+}
+#exitButton
+{
+	-fx-background-color: linear-gradient(to bottom,#DA70D6,#7B68EE);
+	-fx-text-fill: black;
+	-fx-font-family:"Kristen ITC";
+	-fx-font-size: 21px;
+	 -fx-background-radius: 30px;
+}
+#exitButton:hover {
+    -fx-background-color: linear-gradient(to bottom,white,#666633);
+    -fx-text-fill: #003333;
+    -fx-rotate:15deg;
+}
+#player1
+{
+	-fx-background-color: linear-gradient(to bottom,#D8BFD8,#D8BFD8);
+    -fx-background-radius: 10px;
+    -fx-text-fill: #4B0082;
+    -fx-font-size: 33px;
+    -fx-font-weight:bold;
+    -fx-font-family:"Jokerman";
+}
+#player2
+{
+	-fx-background-color: linear-gradient(to bottom,#D8BFD8,#D8BFD8);
+    -fx-background-radius: 10px;
+    -fx-text-fill: #4B0082;
+    -fx-font-size: 33px;
+    -fx-font-weight:bold;
+    -fx-font-family:"Jokerman";
+ }
+
+#player3
+{
+	-fx-background-color: linear-gradient(to bottom,#D8BFD8,#D8BFD8);
+    -fx-background-radius: 10px;
+    -fx-text-fill: #4B0082;
+    -fx-font-size: 33px;
+    -fx-font-weight:bold;
+    -fx-font-family:"Jokerman";
+}
+
+#player4
+{
+	-fx-background-color: linear-gradient(to bottom,#D8BFD8,#D8BFD8);
+    -fx-background-radius: 10px;
+    -fx-text-fill: #4B0082;
+    -fx-font-size: 33px;
+    -fx-font-weight:bold;
+    -fx-font-family:"Jokerman";
+}
+
+#sc1
+{
+	-fx-background-color: #D8BFD8;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #4B0082;
+    -fx-font-size: 32px;
+    -fx-font-weight:bold;
+    -fx-font-family:"Jokerman";
+}
+#sc2
+{
+	-fx-background-color: #D8BFD8;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #4B0082;
+    -fx-font-size: 32px;
+    -fx-font-weight:bold;
+    -fx-font-family:"Jokerman";
+}
+#sc3
+{
+	-fx-background-color: #D8BFD8;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #4B0082;
+    -fx-font-size: 32px;
+    -fx-font-weight:bold;
+    -fx-font-family:"Jokerman";
+}
+#sc4
+{
+	-fx-background-color: #D8BFD8;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #4B0082;
+    -fx-font-size: 32px;
+    -fx-font-weight:bold;
+    -fx-font-family:"Jokerman";
+}
+

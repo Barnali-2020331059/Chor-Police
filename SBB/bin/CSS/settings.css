@@ -1,0 +1,30 @@
+
+.root{
+	-fx-background-image:url('../Images/set.jpg');
+	-fx-background-size:cover;
+}
+.radio-button {
+  -fx-cursor: hand;
+  -fx-font-size: 30px;
+  -fx-font-family:"Jokerman";
+  -fx-text-fill:#191970;
+}
+.radio-button .radio{
+	-fx-background-color:#4B0082;
+	-fx-background-radius:51%;
+}
+.button {
+    -fx-background-color: linear-gradient(to bottom,#FFF0F5,#333399);
+    -fx-background-radius: 75px;
+    -fx-text-fill: black;
+    -fx-font-size: 21px;
+    -fx-font-family:"Kristen ITC";
+    -fx-cursor:hand;
+    
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom,#A9A9A9,#778899);
+    -fx-text-fill: #330000 ;
+    -fx-rotate:15deg;
+}

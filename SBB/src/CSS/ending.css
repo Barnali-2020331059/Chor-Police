@@ -1,0 +1,40 @@
+
+.root{
+	-fx-background-image:url('../Images/ending5.jpg');
+	-fx-background-size:cover;
+}
+
+.label1
+{
+	-fx-background-color: linear-gradient(to bottom,#E0FFFF,#333366);
+    -fx-text-fill: #000033;
+    -fx-font-size: 30px;
+    -fx-font-family:"Maiandra GD";
+    -fx-background-radius: 15px;
+}
+
+.label2
+{
+	-fx-background-color: linear-gradient(to bottom,#E0FFFF,#333366);
+	 -fx-text-fill: #000033;
+	-fx-background-radius: 15px;
+	-fx-font-size: 30px;
+    -fx-font-family:"Maiandra GD";
+ }
+ 
+ .button
+ {
+ 	-fx-background-color: linear-gradient(to bottom,#E0FFFF,#000066);
+	-fx-text-fill: #330033;
+	-fx-font-family:"Kristen ITC";
+	-fx-font-size: 25px;
+	-fx-background-radius: 25px;
+	-fx-cursor:hand;
+ }
+ .button:hover
+ {
+ 	-fx-background-color: linear-gradient(to bottom,#FFEBCD,#696969,black);
+	-fx-text-fill: #000033;
+	-fx-rotate:10deg;
+ }
+ 

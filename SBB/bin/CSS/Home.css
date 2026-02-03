@@ -1,0 +1,22 @@
+
+
+.root{
+	-fx-background-image:url('../Images/homm.jpg');
+	-fx-background-size:cover;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to bottom,#778899,#2F4F4F);
+    -fx-background-radius: 75px;
+    -fx-text-fill: #FFF0F5;
+    -fx-font-size: 35px;
+    -fx-font-family:"Kristen ITC";
+    -fx-cursor:hand;
+    
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom,#A9A9A9,#778899);
+    -fx-text-fill: #000033 ;
+    -fx-rotate:10deg;
+}

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="scenePane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="850.0" prefWidth="1300.0" stylesheets="@../CSS/playground1.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.playground1Controller">
+   <children>
+      <GridPane layoutX="81.0" layoutY="252.0" prefHeight="243.0" prefWidth="125.0" vgap="25.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button fx:id="myButton1" mnemonicParsing="false" onAction="#button1" prefHeight="123.0" prefWidth="125.0" text="?">
+               <font>
+                  <Font name="Arial" size="5.0" />
+               </font></Button>
+            <Button fx:id="myButton2" mnemonicParsing="false" onAction="#button2" prefHeight="109.0" prefWidth="125.0" text="?" GridPane.rowIndex="1" />
+         </children>
+      </GridPane>
+      <GridPane layoutX="227.0" layoutY="252.0" prefHeight="243.0" prefWidth="125.0" vgap="25.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button fx:id="myButton3" mnemonicParsing="false" onAction="#button3" prefHeight="112.0" prefWidth="125.0" text="?" />
+            <Button fx:id="myButton4" mnemonicParsing="false" onAction="#button4" prefHeight="117.0" prefWidth="125.0" text="?" GridPane.rowIndex="1" />
+         </children>
+      </GridPane>
+      <Label layoutX="81.0" layoutY="82.0" prefHeight="64.0" prefWidth="373.0" text="Choose a Box...">
+         <font>
+            <Font name="Lucida Handwriting Italic" size="40.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.5984497666358948" green="0.8100000023841858" blue="0.056699998676776886" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.8859649300575256" green="0.8468621373176575" blue="0.8258067965507507" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Label layoutX="100.0" layoutY="197.0" prefHeight="17.0" prefWidth="180.0" />
+      <Button fx:id="startButton" layoutX="67.0" layoutY="138.0" mnemonicParsing="false" onAction="#start" prefHeight="62.0" prefWidth="348.0" text="click here to start choosing" textFill="#90e0e0" />
+      <Label fx:id="myLabel" layoutX="81.0" layoutY="187.0" prefHeight="53.0" prefWidth="603.0" textFill="#d9c886">
+         <font>
+            <Font name="Franklin Gothic Demi" size="25.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="967.0" layoutY="79.0" prefHeight="69.0" prefWidth="307.0" text="SCOREBOARD">
+         <font>
+            <Font name="Mistral" size="60.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.09205111861228943" green="0.8771929740905762" blue="0.3930221498012543" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.5052996873855591" green="0.2759096920490265" blue="0.6929824352264404" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Button fx:id="exitButton" layoutX="625.0" layoutY="591.0" mnemonicParsing="false" onAction="#exit" prefHeight="69.0" prefWidth="113.0" text="Exit" />
+      <Button fx:id="nextButton" layoutX="494.0" layoutY="512.0" mnemonicParsing="false" onAction="#next" prefHeight="69.0" prefWidth="113.0" text="Next-&gt;" />
+      <GridPane hgap="5.0" layoutX="981.0" layoutY="169.0" prefHeight="325.0" prefWidth="300.0" vgap="5.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="175.33329264322919" minWidth="10.0" prefWidth="142.66670735677084" />
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="107.33329264322919" minWidth="10.0" prefWidth="105.33329264322919" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Label fx:id="player1" alignment="CENTER" prefHeight="81.0" prefWidth="178.0">
+               <font>
+                  <Font name="Script MT Bold" size="12.0" />
+               </font></Label>
+            <Label fx:id="sc1" alignment="CENTER" prefHeight="64.0" prefWidth="124.0" text="0" GridPane.columnIndex="1" />
+            <Label fx:id="player2" alignment="CENTER" prefHeight="77.0" prefWidth="176.0" GridPane.rowIndex="1" />
+            <Label fx:id="sc2" alignment="CENTER" prefHeight="64.0" prefWidth="125.0" text="0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label fx:id="player3" alignment="CENTER" prefHeight="77.0" prefWidth="180.0" GridPane.rowIndex="2" />
+            <Label fx:id="sc3" alignment="CENTER" prefHeight="64.0" prefWidth="123.0" text="0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label fx:id="player4" alignment="CENTER" prefHeight="77.0" prefWidth="175.0" GridPane.rowIndex="3" />
+            <Label fx:id="sc4" alignment="CENTER" prefHeight="64.0" prefWidth="129.0" text="0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+         </children>
+      </GridPane>
+      <Label fx:id="turnLabel" alignment="CENTER" layoutX="360.0" layoutY="335.0" prefHeight="78.0" prefWidth="253.0">
+         <font>
+            <Font name="Jokerman" size="41.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0" startY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.32199999690055847" green="0.6596160531044006" blue="0.699999988079071" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.16470588743686676" green="0.9137254953384399" blue="0.4627451002597809" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+   </children>
+</AnchorPane>
